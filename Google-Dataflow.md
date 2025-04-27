@@ -1,4 +1,4 @@
-## Apache Beam Side Inputs :
+## Apache Beam Side Inputs
 Side Input is generally a small dataset (configuration parameters/lookups/stopwords).
 
 There are 3 different types of Side Inputs that is used in Apache Beam.
@@ -11,7 +11,7 @@ Code example available in the folder **Apache_Beam_SideInputs**/
   2. Beam_SideInput_AsDict.py
   3. Beam_SideInput_AsList.py
    
-## Apache Beam Counts :
+## Apache Beam Counts
 There are 3 different types of Counts that is used in Apache Beam.
 
 Count.Globally()   - counting all elements in a PCollection.  
